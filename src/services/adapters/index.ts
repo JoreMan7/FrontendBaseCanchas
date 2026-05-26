@@ -1,0 +1,1 @@
+export { PitchAdapter } from './pitchAdapter';
